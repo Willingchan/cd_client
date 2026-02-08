@@ -4,3 +4,4 @@ const collaborative_doc = () => (
   </div>
 );
 export default collaborative_doc;
+  
